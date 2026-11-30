@@ -9,7 +9,7 @@ public class Formatter {
 		 */
 		
 		// 1. 데이터를 형식에 맞춰 출력하기 : System.out.printf()
-		String name = "My. Hong"; // 이름: Mr. Hong
+		String name = "Mr. Hong"; // 이름: Mr. Hong
 		System.out.println("이름: " + name);
 		System.out.printf("이름: %s", name);
 		
@@ -52,13 +52,13 @@ public class Formatter {
 		
 		
 		// 2. 형식 문자열 옵션
-		// 2-1. 소수점 아래 자리수를 지정
+		// 2-1. 실수의 소수점 아래 자리수를 지정
 		float rate = 3.141592f;
 		System.out.printf("rate: %f%n", rate);
 		System.out.printf("rate: %.2f%n", rate);
 		System.out.printf("rate: %.4f%n", rate);
 		
-		// 2-2. 전체 출력 자리수를 지정하고, 오른쪽 정렬
+		// 2-2. 정수의 전체 출력 자리수를 지정하고, 오른쪽 정렬
 		int num1 = 1;
 		int num2 = 2;
 		int num3 = 123;
