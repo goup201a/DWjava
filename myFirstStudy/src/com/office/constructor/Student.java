@@ -4,7 +4,7 @@ import java.util.function.ToDoubleBiFunction;
 
 public class Student {
 
-	// 속성(Attribute) - 전역변수
+	// 속성(Attribute) - 전역변수 ->(수정) 인스턴스 변수
 	
 	String name; // null
 	int grade; //  0
@@ -14,9 +14,9 @@ public class Student {
 	
 	 // 생성자 오버로딩(overloading / 과적) - 매개변수를 다르게 하다!
 	
-//	public Student() {
-//		
-//	}
+	public Student() {
+		
+	}
 	
 	public Student(String name, int grade, int age, String major) {
 		System.out.println("constructor");
@@ -39,7 +39,7 @@ public class Student {
 	
 	// 디폴트 생성자(Default Constructor)
 //	public Student() {
-//		 TODO Auto-generater constructor ~~
+//		 
 //	}
 	
 	// 기능
