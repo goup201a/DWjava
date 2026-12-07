@@ -14,9 +14,9 @@ public class Student {
 	
 	 // 생성자 오버로딩(overloading / 과적) - 매개변수를 다르게 하다!
 	
-	public Student() {
-		
-	}
+//	public Student() {
+//		
+//	}
 	
 	public Student(String name, int grade, int age, String major) {
 		System.out.println("constructor");
@@ -29,10 +29,10 @@ public class Student {
 		
 	}
 	
-	public Student(String name) {
-		System.out.println("constructor");
-		
-		name = name;
+//	public Student(String name) {
+//		System.out.println("constructor");
+//		
+//		name = name;
 		
 	}
 	

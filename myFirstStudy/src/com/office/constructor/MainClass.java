@@ -24,9 +24,9 @@ public class MainClass {
 		student2.printInfo(2);
 		student3.printInfo(5);
 		
-		 new Student();
-		 new Student("홍길동");
-		 new Student(null, 0, 0, null);
+//		 new Student();
+//		 new Student("홍길동");
+//		 new Student(null, 0, 0, null);
 		
 		// 호출부
 		Student student4 = new Student("강호동", 1, 20, "씨름");
