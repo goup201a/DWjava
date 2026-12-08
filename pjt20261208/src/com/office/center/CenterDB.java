@@ -1,11 +1,11 @@
 package com.office.center;
 
 import java.util.ArrayList;
-import java.util.Iterator;
 
 public class CenterDB {
 	
 	private ArrayList<Member> members = new ArrayList<Member>();
+	// Member 클래스로 생성된 객체들만 들어갈 수 있는 members 크기가 늘어나는 새 리스트 생성
 	
 	
 	//신규 회원 가입 메서드
@@ -24,26 +24,43 @@ public class CenterDB {
 	//회원 정보 조회 메서드
 	public void searchMember(Member member) {
 		
-		for (int i = 0; i < members.size(); i++) {
-			
-			if (
-			members.get(i).getMemId().equals(member.getMemId())
-			&&
-			members.get(i).getMemPw().equals(member.getMemPw())
-				) {
-				System.out.println("회원 찾았다!!");
-				
-				System.out.println(members.get(i).getMemMail());
-				System.out.println(members.get(i).getMemPhone());
-				
-				
-			} else {
-				System.out.println("회원 못찾았다!!");
-			}
+//		for (int i = 0; i < members.size(); i++) {
+//			
+//			if (
+//			members.get(i).getMemId().equals(member.getMemId())
+//			&&
+//			members.get(i).getMemPw().equals(member.getMemPw())
+//				) {
+//				System.out.println("회원 찾았다!!");
+//				
+//				System.out.println(members.get(i).getMemMail());
+//				System.out.println(members.get(i).getMemPhone());
+//				
+//				
+//			} else {
+//				System.out.println("회원 못찾았다!!");
+//			}
+		
+		 boolean found = false; // 회원을 찾았는지 기억하는 변수
+
+		    for (int i = 0; i < members.size(); i++) { // 모든 회원 검사
+
+		        if (members.get(i).getMemId().equals(member.getMemId())
+		            && members.get(i).getMemPw().equals(member.getMemPw())) {
+
+		            System.out.println("회원 찾았다!!"); // 일치하는 회원 발견
+		            found = true; // 찾았다는 사실 기록
+		            break; // 반복문 종료
+		        }
+		    }
+
+		    if (!found) { // 반복문이 끝났는데도 찾지 못했다면
+		        System.out.println("회원 못찾았다!!");
+		    }
 			
 		}
 		
-	}
+}
 	
 	
 
@@ -81,5 +98,3 @@ public class CenterDB {
 //		// ["hello", "good", "morning"]
 //		
 //	}
-	
-}

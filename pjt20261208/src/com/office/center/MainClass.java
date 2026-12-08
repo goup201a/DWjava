@@ -11,7 +11,7 @@ public class MainClass {
 		
 		CenterDB centerDB = new CenterDB(); // 하나의 객체 안에 똑같은 DB를 쓰게 만들기
 		
-		while (systemFlag) {
+		while (systemFlag) { // 시스템이 하나만 하고 종료되면 안되니까 계속 반복시키기
 			
 			System.out.println("1. 회원등록    2. 회원조회    99. 시스템종료");
 			int seletedMenuNum = scanner.nextInt();
@@ -33,9 +33,9 @@ public class MainClass {
 				String memMail = scanner.next();
 				
 				System.out.println("Input new member PHONE!!");
-				String memphone = scanner.next();
+				String memPhone = scanner.next();
 				
-				Member newMember = new Member(memId, memPw, memMail, memphone);
+				Member newMember = new Member(memId, memPw, memMail, memPhone);
 				
 				// CenterDB centerDB = new CenterDB();  새 객체 생성을 아싸리 밖에서 하기
 				centerDB.addNewMember(newMember);
