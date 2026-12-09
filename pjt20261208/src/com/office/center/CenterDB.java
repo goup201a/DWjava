@@ -67,7 +67,7 @@ public class CenterDB {
 //	public static void main(String[] args) {
 //		
 //		ArrayList<String> list = new ArrayList<String>();
-//		// 스트링의 문자 데이터만 들어갈 수 있음 (제네럴 타입)
+//		// 스트링의 문자 데이터만 들어갈 수 있음 (제네릭 타입)
 //		
 //		//추가
 //		list.add("hello"); //index 0
