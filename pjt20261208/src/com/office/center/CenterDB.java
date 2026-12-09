@@ -24,23 +24,6 @@ public class CenterDB {
 	//회원 정보 조회 메서드
 	public void searchMember(Member member) {
 		
-//		for (int i = 0; i < members.size(); i++) {
-//			
-//			if (
-//			members.get(i).getMemId().equals(member.getMemId())
-//			&&
-//			members.get(i).getMemPw().equals(member.getMemPw())
-//				) {
-//				System.out.println("회원 찾았다!!");
-//				
-//				System.out.println(members.get(i).getMemMail());
-//				System.out.println(members.get(i).getMemPhone());
-//				
-//				
-//			} else {
-//				System.out.println("회원 못찾았다!!");
-//			}
-		
 		 boolean found = false; // 회원을 찾았는지 기억하는 변수
 
 		    for (int i = 0; i < members.size(); i++) { // 모든 회원 검사
