@@ -4,7 +4,7 @@ public class Calculator {
 	
 	public void operate(int n1, int n2, ICalOperator oper) { 
 		oper.operate(n1, n2); // 2. 1번에서의 새객체가 ICalOperator oper에 꽂아짐.
-		// 
+		// 꼭 물어볼 것
 	}
 
 	

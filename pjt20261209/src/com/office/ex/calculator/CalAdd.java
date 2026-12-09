@@ -12,7 +12,6 @@ public class CalAdd implements ICalOperator{
 		@Override
 		public void operate(int n1, int n2) {
 			calAdd(n1, n2);
-			
 		}
 	
 }
