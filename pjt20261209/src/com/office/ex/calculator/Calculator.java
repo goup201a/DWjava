@@ -2,10 +2,13 @@ package com.office.ex.calculator;
 
 public class Calculator {
 	
-	public void operate(int n1, int n2, ICalOperator oper) {
-		oper.operate(n1, n2); // 2번 덧셈의 메서드를 호출함. 덧셈이 매개변수 자리에 넣어졌으니까
+	public void operate(int n1, int n2, ICalOperator oper) { 
+		oper.operate(n1, n2); // 2. 1번에서의 새객체가 ICalOperator oper에 꽂아짐.
+		// 
 	}
 
+	
+	
 	/*
 	// 기능 덧셈, 뺄셈, 곱셉, 나눗셈
 	

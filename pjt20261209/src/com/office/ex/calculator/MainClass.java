@@ -42,8 +42,8 @@ public class MainClass {
 				secondNum = s.nextInt();
 				
 				calculator.operate(firstNum, secondNum, new CalAdd());
-				// new CalAdd()는 객체를 생성해서 Calculator의 ICalOperator operator에 저장
-				// 1번
+				// new CalAdd.operate(firstNum, secondNum); -> 정상 출력됨
+				// 1. new CalAdd()는 객체를 생성해서 Calculator의 ICalOperator oper에 저장
 				System.out.println();
 				
 				break;
