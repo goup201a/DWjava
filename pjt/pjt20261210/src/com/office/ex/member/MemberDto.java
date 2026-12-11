@@ -15,7 +15,7 @@ public class MemberDto { //Date transform object - 데이터를 운반해주는 
 		this.memId = memId;
 		this.memPw = memPw;
 		this.memMail = memMail;
-		this.memPhone = memPhone; // 여기 부분 설명 보충 필요함
+		this.memPhone = memPhone; // 인자를 받아 매개변수에 넣고 그것을 MemberDto 클래스의 멤버 변수에 넣는다
 	}
 
 	

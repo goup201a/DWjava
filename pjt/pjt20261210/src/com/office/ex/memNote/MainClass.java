@@ -1,0 +1,7 @@
+package com.office.ex.memNote;
+
+public class MainClass {
+
+	
+	
+}
