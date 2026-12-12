@@ -6,6 +6,15 @@ public class MemService {
 	
 	String loginId;
 	
+	
+	/**
+	 * [회원가입]
+	 * 역할 : 회원가입 요청을 처리한다.
+	 * 입력 : memberDto (가입할 회원 정보)
+	 * 처리 : MemberDao에 회원 정보 저장을 요청한다.
+	 * 출력 : 가입 성공 1, 실패 0
+	 */
+	
 	public int signUp(MemberDto memberDto) { //회원가입
 		
 		memberDao.insertNewMember(memberDto);
