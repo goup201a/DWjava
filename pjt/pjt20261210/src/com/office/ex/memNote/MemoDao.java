@@ -102,7 +102,7 @@ public class MemoDao { //메모 작성/저장, 조회, 수정, 삭제
 			
 			if (memoDto.getMemoNum() == savedMemo.getMemoNum()) {
 				
-				memoDto.setMemoContent(null);
+				savedMemos.remove(savedMemo);
 				
 				return 1;
 				
