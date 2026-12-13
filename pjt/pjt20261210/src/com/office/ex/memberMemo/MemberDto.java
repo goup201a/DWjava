@@ -1,26 +1,20 @@
-package com.office.ex.memNote;
+package com.office.ex.memberMemo;
 
 public class MemberDto {
 
-	
-	// 인스턴스 변수 (멤버 변수)
 	private String memId;
 	private String memPw;
 	private String memMail;
-	
-	
+
 	public MemberDto() {
 	}	
-	
-	// 정보 담아갈 상자
+
 	public MemberDto(String memId, String memPw, String memMail) {
 		this.memId = memId;
 		this.memPw = memPw;
 		this.memMail = memMail;
 	}
 
-	
-	// Getter, Setter
 	public String getMemId() {
 		return memId;
 	}
@@ -44,7 +38,5 @@ public class MemberDto {
 	public void setMemMail(String memMail) {
 		this.memMail = memMail;
 	}
-	
-	
-}
 
+}

@@ -1,14 +1,10 @@
-package com.office.ex.memNote;
+package com.office.ex.memberMemo;
 
 public class MemoDto {
 
-	
-	// 인스턴스
-	private int memoNum;        //// 접근제한자 주의!!
+	private int memoNum;        
 	private String memoContent;
-	
-	
-	// 생성자 (상자)
+
 	public MemoDto() {
 		
 	}
@@ -19,9 +15,6 @@ public class MemoDto {
 		this.memoContent = memoContent;
 	}
 
-	
-
-	// get, set
 	public int getMemoNum() {
 		return memoNum;
 	}
@@ -37,9 +30,5 @@ public class MemoDto {
 	public void setMemoContent(String memoContent) {
 		this.memoContent = memoContent;
 	}
-	
-	
-	
-	
-	
+
 }
