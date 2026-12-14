@@ -4,8 +4,9 @@ public class MemberService {
 
 	MemberDao memberDao = new MemberDao();
 	
-	String loginId;
+	private String loginId;
 
+	
 	public int signUp(MemberDto memberDto) { 
 
 		return memberDao.insertNewMember(memberDto);

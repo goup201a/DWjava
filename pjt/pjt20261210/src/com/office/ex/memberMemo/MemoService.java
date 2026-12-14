@@ -6,6 +6,7 @@ public class MemoService {
     MemoDao memoDao = new MemoDao();
     int memoNum = 1;
 
+    
     public int writeMemo(String memId, MemoDto memoDto) {
 
         if (memId == null) {

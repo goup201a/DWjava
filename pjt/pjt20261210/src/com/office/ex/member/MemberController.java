@@ -93,7 +93,7 @@ public class MemberController { // 사용자 요청 분석을 하고 MemberServi
 					
 					MemberDto memberDto3 = new MemberDto(memId, memPw, null, null);
 					
-					int resultForSignIn = memberService.signIn(memberDto3, memberDao);
+					resultForSignIn = memberService.signIn(memberDto3, memberDao);
 					
 					if (resultForSignIn > 0) {
 						System.out.println("SIGNIN SUCCESS!!");
