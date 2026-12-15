@@ -1,0 +1,17 @@
+package com.office.memberMemo;
+
+public class CurrentSignInedID {
+
+	private String signInedMemberId;
+
+	
+	public String getSignInedMemberId() {
+		return signInedMemberId;
+	}
+
+	public void setSignInedMemberId(String signInedMemberId) {
+		this.signInedMemberId = signInedMemberId;
+	}
+	
+	
+}
