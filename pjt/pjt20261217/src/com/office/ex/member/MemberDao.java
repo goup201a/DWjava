@@ -27,11 +27,8 @@ public class MemberDao {
 		final String PASSWORD = "1234";
 		
 		
-		// 
 		Connection conn = null;
-		// 
 		PreparedStatement pstmt = null;
-		// 보고서 종이 만들기
 		int result = 0;
 		
 		try {
